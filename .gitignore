@@ -33,3 +33,6 @@ build/
 .vscode/
 configuration/.env
 configuration/application.yml
+configuration/hint.md
+README.md
+questions.md
